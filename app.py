@@ -220,7 +220,7 @@ if prompt:
     # 3. Montar payload e instanciar modelo
     # Utilizando o modelo 1.5 Pro, ideal para raciocínio complexo sobre múltiplos documentos
     genai.configure(api_key=api_key)
-    model = genai.GenerativeModel('gemini-1.5-pro')
+    model = genai.GenerativeModel('gemini-2.5-flash')
     
     contents = gemini_files + [prompt]
     
